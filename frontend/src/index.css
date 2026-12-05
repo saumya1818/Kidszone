@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+@import "tailwindcss";
+:root { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
+body { margin: 0; }
+.brand { font-family: 'Syne', sans-serif; }
+button, a { cursor: pointer; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #e87927; outline-offset: 3px; }
+.circle { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid #e3bfb4; border-radius: 50%; font-size: 24px; line-height: 1; }
+.circle:hover { background: #a93200; color: white; }
