@@ -13,7 +13,7 @@ function App(){
  const [menu,setMenu]=useState(false), [query,setQuery]=useState(''), [searchOpen,setSearchOpen]=useState(false), [panel,setPanel]=useState('')
  return <div className="min-h-screen bg-[#fff1ed] text-[#261814]">
   <Header menu={menu} setMenu={setMenu} query={query} setQuery={setQuery} searchOpen={searchOpen} setSearchOpen={setSearchOpen} setPanel={setPanel}/>
-  {isCategory ? <CategoryPage/> : isBoys ? <BoysPage/> : <HomePage query={query}/>}
+  {isCategory ? <CategoryPage setPanel={setPanel}/> : isBoys ? <BoysPage/> : <HomePage query={query}/>}
   <Footer isBoys={isBoys} setQuery={setQuery} setPanel={setPanel}/><ComingSoonPanel panel={panel} setPanel={setPanel}/></div>
 }
 export default App
